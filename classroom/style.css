@@ -1,0 +1,18 @@
+div{
+    background-color: blue;
+    color:white;
+}
+h1,h2,h3{
+    color:red;
+    text-align: center;
+    text-decoration: overline;
+}
+button{
+    color:beige;
+}
+p{
+    text-align: center;
+}
+a{
+ text-decoration:dotted  wavy blueviolet ;
+}
